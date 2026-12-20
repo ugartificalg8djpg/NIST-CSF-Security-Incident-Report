@@ -70,6 +70,17 @@ The complete incident report analysis is in this repository: [`Incident_Report_A
 
 ---
 
+## Also in this repository: Vulnerability Assessment (NIST SP 800-30 Rev. 1)
+
+A separate piece of work from the incident report above. The incident report uses the **NIST CSF** to respond to an attack that already happened. The vulnerability assessment uses **NIST SP 800-30 Rev. 1** to assess risk to a small business's publicly accessible database server before anything happens.
+
+<a href="./Vulnerability-Assessment-NIST-SP-800-30/"><img src="./Vulnerability-Assessment-NIST-SP-800-30/report-page-1.png" alt="Vulnerability Assessment Report" width="480"></a>
+
+- [Vulnerability Assessment Report (PDF)](./Vulnerability-Assessment-NIST-SP-800-30/Vulnerability_Assessment_Report.pdf)
+- [NIST SP 800-30 Rev. 1 quick guide](./Vulnerability-Assessment-NIST-SP-800-30/NIST_SP_800-30_Quick_Guide.md)
+
+---
+
 <div align="center">
 
 Made with the NIST CSF, an ICMP flood and one very unconfigured firewall
