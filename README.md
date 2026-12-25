@@ -1,8 +1,8 @@
 <div align="center">
 
-# Incident Report Analysis: Applying the NIST CSF
+# Two-Hour Network Outage: Cause and Recovery
 
-**A structured incident report applying the NIST Cybersecurity Framework to a denial of service attack, completed as part of the Google Cybersecurity Professional Certificate**
+**A structured report on a denial of service attack that took a company network offline: what failed, how service was restored and how to stop a repeat. Written using the NIST Cybersecurity Framework (CSF) as part of the Google Cybersecurity Professional Certificate**
 
 ![NIST CSF](https://img.shields.io/badge/Framework-NIST_CSF-A22846?style=for-the-badge&logo=springsecurity&logoColor=white)
 ![DoS](https://img.shields.io/badge/Incident-ICMP_Flood_DoS-E34F26?style=for-the-badge&logo=protondb&logoColor=white)
@@ -50,6 +50,12 @@ To address the event, the network security team implemented:
 ## Key Takeaway
 
 A single overlooked control — one unconfigured firewall — was enough to take the entire internal network offline for two hours. Availability attacks do not require sophisticated intrusion, only an unguarded entry point, which is why perimeter configuration reviews are now a standing item in the security programme.
+
+---
+
+## How This Relates to IT Support
+
+When everything goes down at once, support has to work out what is affected, get the most important services back first and keep a clear record. This report covers all three, plus the root cause and how to stop it happening again.
 
 ---
 
